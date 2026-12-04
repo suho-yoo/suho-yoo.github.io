@@ -26,7 +26,7 @@ You can find more details in my [CV](/assets/CV_SuhoYoo.pdf).
 
 # 📝 Publications
 
-### Preprints
+### Preprint
 
 - <span class="pub-label">6.</span> **VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**     
   **Suho Yoo\***, Youngjoon Jang\*, Hyebin Cho, Taeyeop Lee, Jaewook Jeong, Joon Son Chung  
@@ -48,7 +48,7 @@ You can find more details in my [CV](/assets/CV_SuhoYoo.pdf).
   <span class="pub-venue">arXiv</span> 2026 [[paper]](https://arxiv.org/abs/2607.21179)
 {: .publications }
 
-### Conference Publications
+### Conference
 
 - <span class="pub-label">6.</span> **On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs**  
   **Suho Yoo\***, Youngjoon Jang\*, Joon Son Chung  
