@@ -28,12 +28,9 @@ You can find more details in my [CV](/assets/CV_SuhoYoo.pdf).
 
 ### Preprint
 
-- <span class="pub-label">6.</span> **VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**     
+- <span class="pub-label">5.</span> **VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**     
   **Suho Yoo\***, Youngjoon Jang\*, Hyebin Cho, Taeyeop Lee, Jaewook Jeong, Joon Son Chung  
   <span class="pub-venue">arXiv</span> 2026 [[paper]](https://suho-yoo.github.io/VSpark/)
-- <span class="pub-label">5.</span> **OmniSmartHome: A Multimodal Reasoning Benchmark for Smart-Home Agents**     
-  Jihoo Jung\*, **Suho Yoo\***, Jungsoo Choi, Hyebin Cho, Tae Wook Haam, Hyeonggon Ryu, Sumin Park, Joon Son Chung  
-  <span class="pub-venue">arXiv</span> 2026 [[paper]](https://arxiv.org/abs/2609.32569)
 - <span class="pub-label">4.</span> **OmniKVQuant: KV Cache Quantization for Omni-LLMs**     
   **Suho Yoo\***, Hyunjong Ok\*, Jongmin Choi, Jihoo Jung, Joon Son Chung  
   <span class="pub-venue">arXiv</span> 2026 [[paper]](https://arxiv.org/abs/2609.11582)
@@ -50,6 +47,9 @@ You can find more details in my [CV](/assets/CV_SuhoYoo.pdf).
 
 ### Conference
 
+- <span class="pub-label">7.</span> **OmniSmartHome: A Multimodal Reasoning Benchmark for Smart-Home Agents**     
+  Jihoo Jung\*, **Suho Yoo\***, Jungsoo Choi, Hyebin Cho, Tae Wook Haam, Hyeonggon Ryu, Sumin Park, Joon Son Chung  
+  <span class="pub-venue">ICLR</span> 2026 [[paper]](https://arxiv.org/abs/2609.32569)
 - <span class="pub-label">6.</span> **On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs**  
   **Suho Yoo\***, Youngjoon Jang\*, Joon Son Chung  
   <span class="pub-venue">NeurIPS</span> 2026 [[paper]](https://arxiv.org/abs/2603.14337)
