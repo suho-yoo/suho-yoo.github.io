@@ -49,7 +49,7 @@ You can find more details in my [CV](/assets/CV_SuhoYoo.pdf).
 
 - <span class="pub-label">7.</span> **OmniSmartHome: A Multimodal Reasoning Benchmark for Smart-Home Agents**     
   Jihoo Jung\*, **Suho Yoo\***, Jungsoo Choi, Hyebin Cho, Tae Wook Haam, Hyeonggon Ryu, Sumin Park, Joon Son Chung  
-  <span class="pub-venue">ICLR</span> 2026 [[paper]](https://arxiv.org/abs/2609.32569)
+  <span class="pub-venue">ICLR</span> 2027 [[paper]](https://arxiv.org/abs/2609.32569)
 - <span class="pub-label">6.</span> **On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs**  
   **Suho Yoo\***, Youngjoon Jang\*, Joon Son Chung  
   <span class="pub-venue">NeurIPS</span> 2026 [[paper]](https://arxiv.org/abs/2603.14337)
